@@ -130,10 +130,18 @@ function renderClimateRecordsGrid(data) {
     titleEl.textContent = `🏆 Topp 10 rekordår – ${seasonText} i ${locText}`;
   }
   if (subEl) {
-    subEl.textContent = `Historiske observasjoner fra 1900 til i dag for ${seasonText} i ${locText}`;
+    const spanText = (data.summary?.firstYear && data.summary?.lastYear)
+      ? `${data.summary.firstYear}–${data.summary.lastYear}`
+      : 'målte år';
+    subEl.textContent = `Reelle målestasjonsdata (${spanText}) for ${seasonText} i ${locText}`;
   }
 
   const list = data.records[activeClimateCategory] || [];
+
+  if (list.length === 0) {
+    container.innerHTML = `<div class="loading-skeleton">${activeClimateCategory === 'wettest' ? 'Årlige nedbørsmålinger er ikke tilgjengelig i dette stasjonsdatasettet (kun temperaturmålinger).' : 'Ingen registrerte målinger for denne kategorien.'}</div>`;
+    return;
+  }
 
   container.innerHTML = list.map((item, idx) => {
     let valueStr = '';
@@ -191,17 +199,13 @@ function updateKPICards(data) {
     const trendVal = data.summary.recentTrendIncrease;
     tempIncEl.textContent = `${trendVal > 0 ? '+' : ''}${trendVal} °C`;
   }
-  if (tempDescEl) tempDescEl.textContent = `For ${locText} fra 1961–1990 normal`;
+  if (tempDescEl) tempDescEl.textContent = `For ${locText} fra ${data.summary.baselineLabel || '1961–1990 normal'}`;
 
-  // Dynamisk beregnet nedbørsendring basert på 10-års glidende klimatrend (1900-1909 vs 2016-2025)
   if (rainLabelEl) rainLabelEl.textContent = `Nedbørsendring`;
-  if (rainIncEl && data.series && data.series.length >= 10) {
-    const first10Avg = data.series.slice(0, 10).reduce((sum, item) => sum + item.precipMm, 0) / 10;
-    const last10Avg = data.series.slice(-10).reduce((sum, item) => sum + item.precipMm, 0) / 10;
-    const diffPct = Math.round(((last10Avg - first10Avg) / first10Avg) * 100);
-    rainIncEl.textContent = `${diffPct > 0 ? '+' : ''}${diffPct} %`;
+  if (rainIncEl) {
+    rainIncEl.textContent = `Ikke målt`;
   }
-  if (rainDescEl) rainDescEl.textContent = `Trendøkning (${seasonText}) fra 1900 til i dag`;
+  if (rainDescEl) rainDescEl.textContent = `Kun temperaturmålinger i Frost-datasettet`;
 
   // Dynamisk varmeste registrert år for denne stasjonen og årstiden
   if (warmestLabelEl) warmestLabelEl.textContent = `Varmeste registrert (${seasonText})`;
@@ -254,7 +258,7 @@ function updateKPICards(data) {
 }
 
 const STATION_PROVENANCE_INFO = {
-  norway: '📡 Datakilde: MET Norway nasjonalt homogenisert klimagjennomsnitt (1900–2025)',
+  norway: '📡 Datakilde: Beregnet snitt av 16 norske fastlandsstasjoner med 1961–1990-normal (MET Norway / Frost)',
   oslo_blindern: '📡 Datakilder: 1937–2025: Oslo – Blindern (SN18700) | 1900–1936: Oslo – Observatoriet (SN18500)',
   lillehammer: '📡 Datakilder: 1982–2025: Lillehammer – Sæterengen (SN12550) | 1900–1981: Lillehammer I/II (SN12530)',
   drammen: '📡 Datakilder: 1965–2025: Drammen – Berskog (SN17150) | 1900–1964: Drammen (SN17100)',
@@ -298,8 +302,11 @@ function renderAnomalyChart(data) {
 
   const sourceBannerEl = document.getElementById('climate-data-source-banner');
   if (sourceBannerEl) {
-    const info = STATION_PROVENANCE_INFO[currentStation] || '📡 Datakilde: MET Norway Frost API (frost.met.no)';
-    sourceBannerEl.textContent = info;
+    const baseInfo = STATION_PROVENANCE_INFO[currentStation] || '📡 Datakilde: MET Norway Frost API (frost.met.no)';
+    const spanSuffix = (data.summary?.firstYear && data.summary?.lastYear)
+      ? ` | Faktiske målinger i graf: ${data.summary.firstYear}–${data.summary.lastYear}`
+      : '';
+    sourceBannerEl.textContent = `${baseInfo}${spanSuffix}`;
   }
 
   const canvas = document.getElementById('climate-trend-chart');
@@ -315,13 +322,7 @@ function renderAnomalyChart(data) {
   const years = series.map(s => s.year);
   const anomalies = series.map(s => s.anomaly);
   const trends = series.map(s => s.trend);
-  const precipTrends = series.map((_, idx) => {
-    const start = Math.max(0, idx - 4);
-    const end = Math.min(series.length, idx + 5);
-    const window = series.slice(start, end);
-    const avg = window.reduce((sum, item) => sum + item.precipMm, 0) / window.length;
-    return Math.round(avg);
-  });
+  const precipTrends = series.map(() => null);
 
   // Beregn dynamisk min og max for uavhengig 100% vertikal utnyttelse for alle områder
   const minAnomaly = Math.min(...anomalies);
@@ -356,6 +357,7 @@ function renderAnomalyChart(data) {
           type: 'line',
           label: '10-års Snittnedbør (mm)',
           data: precipTrends,
+          hidden: true,
           borderColor: '#06b6d4',
           borderWidth: 2,
           borderDash: [4, 4],
@@ -366,7 +368,7 @@ function renderAnomalyChart(data) {
         },
         {
           type: 'bar',
-          label: 'Temperaturavvik fra 1961–1990 normal (°C)',
+          label: `Temperaturavvik fra ${data.summary?.baselineLabel || '1961–1990 normal'} (°C)`,
           data: anomalies,
           backgroundColor: barColors,
           borderColor: borderColors,
@@ -444,7 +446,7 @@ function renderAnomalyChart(data) {
         },
         yPrecip: {
           type: 'linear',
-          display: true,
+          display: false,
           position: 'right',
           title: {
             display: false
