@@ -71,6 +71,9 @@ export async function initGlobalClimateView() {
     if (currentGlobalData) {
       currentGlobalData = getGlobalDataForRegion(currentGlobalRegion);
       if (activeVariable === 'enso') renderGlobalChart(currentGlobalData);
+      if (activeGlobalRecordCategory === 'elNino' || activeGlobalRecordCategory === 'laNina') {
+        renderGlobalRecordsGrid(currentGlobalData);
+      }
     }
   }).catch(() => {});
 
@@ -107,14 +110,14 @@ function renderGlobalChart(data) {
 
   const chartTitleEl = document.getElementById('global-chart-title');
   if (chartTitleEl && data) {
-    const varNames = {
-      temp: 'Temperaturavvik fra før-industrielt snitt',
-      co2: 'Atmosfærisk CO₂-konsentrasjon (Keeling-kurven)',
-      sealevel: 'Global Havnivåstigning',
-      ice: 'Arktisk Sjøis Minimum',
-      enso: 'ENSO (El Niño / La Niña)'
+    const varTitles = {
+      temp: `Temperaturavvik fra før-industrielt snitt – ${data.regionName}`,
+      co2: 'Atmosfærisk CO₂-konsentrasjon (Keeling-kurven / Law Dome)',
+      sealevel: 'Havnivåstigning (9 amerikanske langtidsmålere – NOAA CO-OPS)',
+      ice: 'Arktisk Sjøis Minimum (NSIDC 1979–2025)',
+      enso: 'ENSO (El Niño / La Niña – NOAA CPC ONI)'
     };
-    chartTitleEl.textContent = `${varNames[activeVariable] || 'Klimaindikator'} – ${data.regionName}`;
+    chartTitleEl.textContent = varTitles[activeVariable] || 'Klimaindikator';
   }
 
   const ctx = canvas.getContext('2d');
