@@ -37,23 +37,37 @@ export async function initExtremes(onSelectLocation) {
   }
 
   // Hent data med live oppdaterings-callback
-  try {
-    currentExtremesData = await fetchExtremesData((freshData) => {
-      currentExtremesData = freshData;
-      if (timestampEl) timestampEl.textContent = freshData.timestamp;
-      renderExtremesGrid();
-    });
+  async function loadAndRenderExtremes() {
+    try {
+      const data = await fetchExtremesData((freshData) => {
+        currentExtremesData = freshData;
+        if (timestampEl) timestampEl.textContent = freshData.timestamp;
+        renderExtremesGrid();
+      });
 
-    if (currentExtremesData) {
-      if (timestampEl) timestampEl.textContent = currentExtremesData.timestamp;
-      renderExtremesGrid();
-    } else {
-      container.innerHTML = '<div class="loading-skeleton">Kunne ikke laste ekstremdata akkurat nå.</div>';
+      if (data) {
+        currentExtremesData = data;
+        if (timestampEl) timestampEl.textContent = data.timestamp;
+        renderExtremesGrid();
+      } else {
+        container.innerHTML = '<div class="loading-skeleton">Kunne ikke laste ekstremdata akkurat nå.</div>';
+      }
+    } catch (err) {
+      console.error('Feil i initExtremes:', err);
+      container.innerHTML = '<div class="loading-skeleton">Feil ved laste ekstremdata.</div>';
     }
-  } catch (err) {
-    console.error('Feil i initExtremes:', err);
-    container.innerHTML = '<div class="loading-skeleton">Feil ved laste ekstremdata.</div>';
   }
+
+  await loadAndRenderExtremes();
+
+  // Oppdater automatisk dersom fanen har ligget ubrukt i bakgrunnen i > 15 minutter
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && currentExtremesData?.fetchedAt) {
+      if (Date.now() - currentExtremesData.fetchedAt >= 15 * 60 * 1000) {
+        loadAndRenderExtremes();
+      }
+    }
+  });
 }
 
 function renderExtremesGrid() {

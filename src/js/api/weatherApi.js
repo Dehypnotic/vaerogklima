@@ -323,7 +323,7 @@ async function fetchOpenMeteoBatchAllKommuner(validKommuner) {
  * Bruker 15-minutters cache og lynrask 0.5s batch-henting.
  */
 export async function fetchExtremesData(onFreshData) {
-  const cacheKey = 'cache_extremes_v14';
+  const cacheKey = 'cache_extremes_v15';
   const cached = getCache(cacheKey);
 
   const isFresh = cached && cached.allProcessed && cached.allProcessed.length >= 300 && cached.fetchedAt && (Date.now() - cached.fetchedAt < 15 * 60 * 1000);
@@ -340,26 +340,29 @@ export async function fetchExtremesData(onFreshData) {
 
   if (validKommuner.length === 0) return null;
 
-  // Laster ferske live-målinger for alle 357 kommuner på 0.5 sekunder via batch-API
-  fetchOpenMeteoBatchAllKommuner(validKommuner).then(results => {
+  // Vent på ferske live-målinger for alle kommuner før visning slik at utdaterte fallback-tall ikke vises ved oppstart
+  try {
+    const results = await fetchOpenMeteoBatchAllKommuner(validKommuner);
     if (results && results.length >= 300) {
       const freshResult = formatExtremesOutput(results);
       setCache(cacheKey, freshResult);
       if (typeof onFreshData === 'function') {
         onFreshData(freshResult);
       }
+      return freshResult;
     }
-  }).catch((err) => {
+  } catch (err) {
     console.warn('Kunne ikke hente ferske batch-ekstremer:', err);
-  });
+  }
 
-  if (cached && cached.allProcessed && cached.allProcessed.length >= 300) {
-    const tempCopy = { ...cached };
-    tempCopy.timestamp = `Oppdaterer live-målinger... (Måling kl. ${cached.displayTime || '07:00'})`;
+  const staleCache = getCacheAnyAge(cacheKey);
+  if (staleCache && staleCache.allProcessed && staleCache.allProcessed.length >= 300) {
+    const tempCopy = { ...staleCache };
+    tempCopy.timestamp = `Kunne ikke oppdatere – viser sist lagrede måling (${staleCache.displayTime || 'ukjent tid'})`;
     return tempCopy;
   }
 
-  return formatExtremesOutput(extremesFallbackData, "Laster ferske live-målinger...");
+  return formatExtremesOutput(extremesFallbackData, "Kunne ikke hente live-målinger – viser reserveverdier");
 }
 
 function formatExtremesOutput(allProcessed, customStatusText) {

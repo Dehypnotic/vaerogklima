@@ -32,8 +32,8 @@
     {
         "kommune": "Frogn",
         "fylke": "Akershus",
-        "lat": 59.2459,
-        "lon": 10.4101
+        "lat": 59.6667,
+        "lon": 10.6333
     },
     {
         "kommune": "Nesodden",
@@ -68,14 +68,14 @@
     {
         "kommune": "Vestby",
         "fylke": "Akershus",
-        "lat": 58.0999,
-        "lon": 6.587
+        "lat": 59.6019,
+        "lon": 10.7475
     },
     {
         "kommune": "Våler",
         "fylke": "Østfold",
-        "lat": 60.2333,
-        "lon": 11.3167
+        "lat": 59.4881,
+        "lon": 10.8669
     },
     {
         "kommune": "Fredrikstad",
@@ -140,8 +140,8 @@
     {
         "kommune": "Enebakk",
         "fylke": "Akershus",
-        "lat": 59.7833,
-        "lon": 11.25
+        "lat": 59.7642,
+        "lon": 11.1464
     },
     {
         "kommune": "Nes",
@@ -164,8 +164,8 @@
     {
         "kommune": "Gjerdrum",
         "fylke": "Akershus",
-        "lat": 60.6833,
-        "lon": 11.7955
+        "lat": 60.0714,
+        "lon": 11.0342
     },
     {
         "kommune": "Nannestad",
@@ -224,8 +224,8 @@
     {
         "kommune": "Åsnes",
         "fylke": "Innlandet",
-        "lat": 59.0967,
-        "lon": 10.241
+        "lat": 60.6125,
+        "lon": 12.0124
     },
     {
         "kommune": "Stange",
@@ -236,8 +236,8 @@
     {
         "kommune": "Hamar",
         "fylke": "Innlandet",
-        "lat": 58.9333,
-        "lon": 5.9667
+        "lat": 60.7944,
+        "lon": 11.0678
     },
     {
         "kommune": "Ringsaker",
@@ -266,8 +266,8 @@
     {
         "kommune": "Våler",
         "fylke": "Innlandet",
-        "lat": 60.2333,
-        "lon": 11.3167
+        "lat": 60.6778,
+        "lon": 11.8333
     },
     {
         "kommune": "Engerdal",
@@ -278,8 +278,8 @@
     {
         "kommune": "Åmot",
         "fylke": "Innlandet",
-        "lat": 59.5697,
-        "lon": 7.9887
+        "lat": 61.1353,
+        "lon": 11.3744
     },
     {
         "kommune": "Stor-Elvdal",
@@ -290,8 +290,8 @@
     {
         "kommune": "Rendalen",
         "fylke": "Innlandet",
-        "lat": 59.4176,
-        "lon": 9.9485
+        "lat": 61.8913,
+        "lon": 11.0777
     },
     {
         "kommune": "Tynset",
@@ -308,8 +308,8 @@
     {
         "kommune": "Os",
         "fylke": "Innlandet",
-        "lat": 67.5383,
-        "lon": 14.8343
+        "lat": 62.4965,
+        "lon": 11.2233
     },
     {
         "kommune": "Alvdal",
@@ -380,8 +380,8 @@
     {
         "kommune": "Vågå",
         "fylke": "Innlandet",
-        "lat": 59.2833,
-        "lon": 5.3642
+        "lat": 61.875,
+        "lon": 9.0967
     },
     {
         "kommune": "Lom",
@@ -398,20 +398,20 @@
     {
         "kommune": "Lunner",
         "fylke": "Akershus",
-        "lat": 58.4333,
-        "lon": 8.7
+        "lat": 60.2881,
+        "lon": 10.6
     },
     {
         "kommune": "Gran",
         "fylke": "Innlandet",
-        "lat": 63.9167,
-        "lon": 11.2833
+        "lat": 60.3926,
+        "lon": 10.5618
     },
     {
         "kommune": "Gjøvik",
         "fylke": "Innlandet",
-        "lat": 69.1381,
-        "lon": 17.32
+        "lat": 60.7957,
+        "lon": 10.6916
     },
     {
         "kommune": "Østre Toten",
@@ -434,8 +434,8 @@
     {
         "kommune": "Nordre Land",
         "fylke": "Innlandet",
-        "lat": 61.1911,
-        "lon": 12.481
+        "lat": 60.84,
+        "lon": 10.0618
     },
     {
         "kommune": "Etnedal",
@@ -470,8 +470,8 @@
     {
         "kommune": "Vang",
         "fylke": "Innlandet",
-        "lat": 69.4667,
-        "lon": 18.0
+        "lat": 61.1251,
+        "lon": 8.5708
     },
     {
         "kommune": "Drammen",
@@ -482,8 +482,8 @@
     {
         "kommune": "Holmestrand",
         "fylke": "Vestfold",
-        "lat": 59.0,
-        "lon": 9.8
+        "lat": 59.4875,
+        "lon": 10.3175
     },
     {
         "kommune": "Tønsberg",
@@ -536,8 +536,8 @@
     {
         "kommune": "Lier",
         "fylke": "Buskerud",
-        "lat": 59.5833,
-        "lon": 5.4833
+        "lat": 59.7833,
+        "lon": 10.2333
     },
     {
         "kommune": "Ringerike",
@@ -566,8 +566,8 @@
     {
         "kommune": "Flå",
         "fylke": "Buskerud",
-        "lat": 63.1977,
-        "lon": 10.302
+        "lat": 60.43,
+        "lon": 9.4619
     },
     {
         "kommune": "Nesbyen",
@@ -596,8 +596,8 @@
     {
         "kommune": "Ål",
         "fylke": "Buskerud",
-        "lat": 60.35,
-        "lon": 10.5833
+        "lat": 60.6283,
+        "lon": 8.5586
     },
     {
         "kommune": "Hol",
@@ -626,8 +626,8 @@
     {
         "kommune": "Tinn",
         "fylke": "Telemark",
-        "lat": 59.55,
-        "lon": 9.25
+        "lat": 59.8811,
+        "lon": 8.5831
     },
     {
         "kommune": "Notodden",
@@ -698,8 +698,8 @@
     {
         "kommune": "Vinje",
         "fylke": "Telemark",
-        "lat": 68.3226,
-        "lon": 14.2014
+        "lat": 59.5716,
+        "lon": 7.9883
     },
     {
         "kommune": "Fyresdal",
@@ -752,8 +752,8 @@
     {
         "kommune": "Sandnes",
         "fylke": "Rogaland",
-        "lat": 62.15,
-        "lon": 5.6667
+        "lat": 58.85,
+        "lon": 5.7333
     },
     {
         "kommune": "Hjelmeland",
@@ -788,8 +788,8 @@
     {
         "kommune": "Gjesdal",
         "fylke": "Rogaland",
-        "lat": 58.95,
-        "lon": 5.8743
+        "lat": 58.7648,
+        "lon": 5.8555
     },
     {
         "kommune": "Time",
@@ -800,8 +800,8 @@
     {
         "kommune": "Klepp",
         "fylke": "Rogaland",
-        "lat": 60.1892,
-        "lon": 5.1478
+        "lat": 58.7736,
+        "lon": 5.6328
     },
     {
         "kommune": "Hå",
@@ -878,8 +878,8 @@
     {
         "kommune": "Hægebostad",
         "fylke": "Agder",
-        "lat": 58.2,
-        "lon": 7.35
+        "lat": 58.3978,
+        "lon": 7.2258
     },
     {
         "kommune": "Kristiansand",
@@ -926,8 +926,8 @@
     {
         "kommune": "Birkenes",
         "fylke": "Agder",
-        "lat": 58.0833,
-        "lon": 6.8667
+        "lat": 58.3309,
+        "lon": 8.2323
     },
     {
         "kommune": "Lillesand",
@@ -950,14 +950,14 @@
     {
         "kommune": "Åmli",
         "fylke": "Agder",
-        "lat": 58.9833,
-        "lon": 9.85
+        "lat": 58.7663,
+        "lon": 8.4858
     },
     {
         "kommune": "Grimstad",
         "fylke": "Agder",
-        "lat": 68.7512,
-        "lon": 14.5785
+        "lat": 58.3405,
+        "lon": 8.5934
     },
     {
         "kommune": "Tvedestrand",
@@ -968,14 +968,14 @@
     {
         "kommune": "Risør",
         "fylke": "Agder",
-        "lat": 58.0167,
-        "lon": 7.4333
+        "lat": 58.7206,
+        "lon": 9.2342
     },
     {
         "kommune": "Gjerstad",
         "fylke": "Agder",
-        "lat": 59.0571,
-        "lon": 10.1037
+        "lat": 58.8809,
+        "lon": 9.0175
     },
     {
         "kommune": "Vegårshei",
@@ -992,8 +992,8 @@
     {
         "kommune": "Øygarden",
         "fylke": "Vestland",
-        "lat": 62.9522,
-        "lon": 7.4118
+        "lat": 60.3572,
+        "lon": 5.1244
     },
     {
         "kommune": "Bjørnafjorden",
@@ -1022,8 +1022,8 @@
     {
         "kommune": "Stord",
         "fylke": "Vestland",
-        "lat": 69.4362,
-        "lon": 19.5593
+        "lat": 59.7833,
+        "lon": 5.5
     },
     {
         "kommune": "Fitjar",
@@ -1088,8 +1088,8 @@
     {
         "kommune": "Kvam",
         "fylke": "Vestland",
-        "lat": 64.1401,
-        "lon": 11.7394
+        "lat": 60.3667,
+        "lon": 6.1333
     },
     {
         "kommune": "Ullensvang",
@@ -1136,8 +1136,8 @@
     {
         "kommune": "Modalen",
         "fylke": "Vestland",
-        "lat": 60.2167,
-        "lon": 9.95
+        "lat": 60.8161,
+        "lon": 5.8053
     },
     {
         "kommune": "Eidfjord",
@@ -1166,8 +1166,8 @@
     {
         "kommune": "Gulen",
         "fylke": "Vestland",
-        "lat": 61.1833,
-        "lon": 5.0667
+        "lat": 60.9811,
+        "lon": 5.0736
     },
     {
         "kommune": "Høyanger",
@@ -1190,14 +1190,14 @@
     {
         "kommune": "Sula",
         "fylke": "Møre og Romsdal",
-        "lat": 62.4223,
-        "lon": 6.2301
+        "lat": 62.4408,
+        "lon": 6.1972
     },
     {
         "kommune": "Giske",
         "fylke": "Møre og Romsdal",
-        "lat": 62.4833,
-        "lon": 6.8667
+        "lat": 62.5078,
+        "lon": 6.1267
     },
     {
         "kommune": "Hareid",
@@ -1214,14 +1214,14 @@
     {
         "kommune": "Herøy",
         "fylke": "Møre og Romsdal",
-        "lat": 65.9833,
-        "lon": 12.2833
+        "lat": 62.3417,
+        "lon": 5.6339
     },
     {
         "kommune": "Sande",
         "fylke": "Møre og Romsdal",
-        "lat": 59.5868,
-        "lon": 10.2081
+        "lat": 62.2028,
+        "lon": 5.5772
     },
     {
         "kommune": "Volda",
@@ -1250,8 +1250,8 @@
     {
         "kommune": "Fjord",
         "fylke": "Møre og Romsdal",
-        "lat": 70.1796,
-        "lon": 23.3778
+        "lat": 62.2978,
+        "lon": 7.2636
     },
     {
         "kommune": "Sykkylven",
@@ -1322,8 +1322,8 @@
     {
         "kommune": "Sunndal",
         "fylke": "Møre og Romsdal",
-        "lat": 60.1167,
-        "lon": 6.2833
+        "lat": 62.6753,
+        "lon": 8.5514
     },
     {
         "kommune": "Tingvoll",
@@ -1334,8 +1334,8 @@
     {
         "kommune": "Gjemnes",
         "fylke": "Møre og Romsdal",
-        "lat": 62.9074,
-        "lon": 7.8764
+        "lat": 62.8936,
+        "lon": 7.6742
     },
     {
         "kommune": "Surnadal",
@@ -1352,8 +1352,8 @@
     {
         "kommune": "Heim",
         "fylke": "Trøndelag",
-        "lat": 63.2093,
-        "lon": 8.7812
+        "lat": 63.2906,
+        "lon": 9.0889
     },
     {
         "kommune": "Kinn",
@@ -1394,8 +1394,8 @@
     {
         "kommune": "Sogndal",
         "fylke": "Vestland",
-        "lat": 58.3229,
-        "lon": 6.2843
+        "lat": 61.1846,
+        "lon": 6.8502
     },
     {
         "kommune": "Lærdal",
@@ -1412,14 +1412,14 @@
     {
         "kommune": "Årdal",
         "fylke": "Vestland",
-        "lat": 59.155,
-        "lon": 6.1943
+        "lat": 61.2369,
+        "lon": 7.6983
     },
     {
         "kommune": "Vik",
         "fylke": "Vestland",
-        "lat": 65.3125,
-        "lon": 12.1673
+        "lat": 61.0878,
+        "lon": 6.5794
     },
     {
         "kommune": "Solund",
@@ -1460,8 +1460,8 @@
     {
         "kommune": "Ørland",
         "fylke": "Trøndelag",
-        "lat": 59.5508,
-        "lon": 6.3823
+        "lat": 63.765,
+        "lon": 9.8106
     },
     {
         "kommune": "Orkland",
@@ -1490,8 +1490,8 @@
     {
         "kommune": "Frøya",
         "fylke": "Trøndelag",
-        "lat": 61.7723,
-        "lon": 4.8919
+        "lat": 63.7253,
+        "lon": 8.8339
     },
     {
         "kommune": "Midtre Gauldal",
@@ -1592,8 +1592,8 @@
     {
         "kommune": "Osen",
         "fylke": "Trøndelag",
-        "lat": 59.493,
-        "lon": 6.5192
+        "lat": 64.2975,
+        "lon": 10.5106
     },
     {
         "kommune": "Flatanger",
@@ -1646,8 +1646,8 @@
     {
         "kommune": "Røyrvik",
         "fylke": "Trøndelag",
-        "lat": 67.1909,
-        "lon": 14.7066
+        "lat": 64.8839,
+        "lon": 13.5626
     },
     {
         "kommune": "Nærøysund",
@@ -1682,8 +1682,8 @@
     {
         "kommune": "Røst",
         "fylke": "Nordland",
-        "lat": 63.7215,
-        "lon": 9.6994
+        "lat": 67.5243,
+        "lon": 12.1152
     },
     {
         "kommune": "Gildeskål",
@@ -1700,8 +1700,8 @@
     {
         "kommune": "Meløy",
         "fylke": "Nordland",
-        "lat": 68.9167,
-        "lon": 15.2833
+        "lat": 66.8728,
+        "lon": 13.7075
     },
     {
         "kommune": "Rødøy",
@@ -1712,8 +1712,8 @@
     {
         "kommune": "Fauske",
         "fylke": "Nordland",
-        "lat": 68.6657,
-        "lon": 16.5754
+        "lat": 67.2589,
+        "lon": 15.3917
     },
     {
         "kommune": "Sørfold",
@@ -1748,8 +1748,8 @@
     {
         "kommune": "Vågan",
         "fylke": "Nordland",
-        "lat": 63.45,
-        "lon": 9.2667
+        "lat": 68.2333,
+        "lon": 14.5667
     },
     {
         "kommune": "Hadsel",
@@ -1766,8 +1766,8 @@
     {
         "kommune": "Flakstad",
         "fylke": "Nordland",
-        "lat": 69.1911,
-        "lon": 17.045
+        "lat": 68.0908,
+        "lon": 13.2317
     },
     {
         "kommune": "Moskenes",
@@ -1784,8 +1784,8 @@
     {
         "kommune": "Øksnes",
         "fylke": "Nordland",
-        "lat": 64.1793,
-        "lon": 11.8617
+        "lat": 68.9172,
+        "lon": 15.0683
     },
     {
         "kommune": "Kvæfjord",
@@ -1802,14 +1802,14 @@
     {
         "kommune": "Bø",
         "fylke": "Nordland",
-        "lat": 68.6561,
-        "lon": 15.3194
+        "lat": 68.6888,
+        "lon": 14.472
     },
     {
         "kommune": "Andøy",
         "fylke": "Nordland",
-        "lat": 58.1125,
-        "lon": 7.9789
+        "lat": 69.3139,
+        "lon": 16.1181
     },
     {
         "kommune": "Evenes",
@@ -1838,8 +1838,8 @@
     {
         "kommune": "Grane",
         "fylke": "Nordland",
-        "lat": 58.449,
-        "lon": 7.0162
+        "lat": 65.5333,
+        "lon": 13.4061
     },
     {
         "kommune": "Hattfjelldal",
@@ -1892,8 +1892,8 @@
     {
         "kommune": "Leirfjord",
         "fylke": "Nordland",
-        "lat": 67.5763,
-        "lon": 15.7706
+        "lat": 66.065,
+        "lon": 12.9453
     },
     {
         "kommune": "Brønnøy",
@@ -1928,8 +1928,8 @@
     {
         "kommune": "Storfjord",
         "fylke": "Troms",
-        "lat": 68.15,
-        "lon": 13.7667
+        "lat": 69.2706,
+        "lon": 19.9592
     },
     {
         "kommune": "Lyngen",
@@ -1940,8 +1940,8 @@
     {
         "kommune": "Karlsøy",
         "fylke": "Troms",
-        "lat": 68.0009,
-        "lon": 15.7655
+        "lat": 69.9669,
+        "lon": 19.6275
     },
     {
         "kommune": "Kåfjord",
@@ -1988,8 +1988,8 @@
     {
         "kommune": "Dyrøy",
         "fylke": "Troms",
-        "lat": 68.8167,
-        "lon": 14.8167
+        "lat": 69.0886,
+        "lon": 17.6947
     },
     {
         "kommune": "Målselv",
@@ -2006,8 +2006,8 @@
     {
         "kommune": "Lavangen",
         "fylke": "Troms",
-        "lat": 68.5333,
-        "lon": 16.6227
+        "lat": 68.7469,
+        "lon": 17.8061
     },
     {
         "kommune": "Bardu",
